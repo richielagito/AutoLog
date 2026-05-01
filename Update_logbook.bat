@@ -17,7 +17,7 @@ cd /d "C:\Users\PUSDATIN 01\OneDrive\OneDrive - Universitas Tarumanagara\PUSDATI
 
 echo Menjalankan Auto Logbook...
 :: Sisipkan input bulan target ke dalam argument Python
-powershell -ExecutionPolicy Bypass -Command ".\venv\Scripts\Activate.ps1; python generate_logbook.py %bulan_input%"
+powershell -ExecutionPolicy Bypass -Command ".\.venv\Scripts\Activate.ps1; python generate_logbook.py %bulan_input%"
 
 echo.
 echo Mencari dan membuka file logbook terbaru...

@@ -29,19 +29,19 @@ git clone https://github.com/USERNAME_ANDA/AutoLog.git
 cd AutoLog
 
 # Buat virtual environment
-python -m venv venv
+python -m venv .venv
 
 # Aktivasi virtual environment
 # Windows (PowerShell):
-.\venv\Scripts\Activate.ps1
+.\.venv\Scripts\Activate.ps1
 # Windows (CMD):
-venv\Scripts\activate.bat
+.venv\Scripts\activate.bat
 # Mac / Linux:
 source venv/bin/activate
 
 # Install dependencies yang dibutuhkan
 python -m pip install --upgrade pip
-python -m pip install python-docx docxtpl
+python -m pip install python-docx docxtpl holidays
 ```
 
 ### 2. Penyesuaian Script (Wajib Diubah!)
@@ -114,6 +114,7 @@ AutoLog/
 - Python 3.6+
 - `python-docx`
 - `docxtpl`
+- `holidays`
 
 ## 👤 Author
 
